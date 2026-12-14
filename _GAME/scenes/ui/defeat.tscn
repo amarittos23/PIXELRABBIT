@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://cpsust3e8vjck"]
+
+[ext_resource type="Script" uid="uid://bur73pcibrb3j" path="res://scripts/ui/defeat.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/themes/pixelrabbit_theme.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://5omobksnog16" path="res://assets/ui/360_F_699597569_29Kfh8oYvNFweONelrxgboM92IlUeLgW.jpg" id="3"]
+[ext_resource type="Texture2D" uid="uid://b14p3cawdr5bt" path="res://assets/Buttons/e19824d6-cedc-49ba-9623-38fb6c6816e8.webp" id="4"]
+[ext_resource type="Texture2D" uid="uid://djq4ae3belq6c" path="res://assets/Buttons/button normal.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://b50av6w4agmue" path="res://assets/Buttons/button pressed.webp" id="6"]
+[ext_resource type="Texture2D" uid="uid://bwr1wsq7rb3xj" path="res://assets/Buttons/button hover.webp" id="7"]
+[ext_resource type="Texture2D" uid="uid://bi2ixxvy3pm64" path="res://assets/backgrounds/568c4f24-9c94-4138-97ce-c55449e5a9cc.webp" id="8_3k0gy"]
+
+[node name="Defeat" type="Control" unique_id=1539700927]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+
+[node name="BackgroundArtwork" type="TextureRect" parent="." unique_id=1115903882]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=13536417]
+repeat_size = Vector2(1152, 0)
+autoscroll = Vector2(-150, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=2077239047]
+position = Vector2(652, 556)
+texture = ExtResource("8_3k0gy")
+
+[node name="ResultPanel" type="NinePatchRect" parent="." unique_id=1438631004]
+layout_mode = 0
+offset_left = 213.0
+offset_top = 61.0
+offset_right = 1044.0
+offset_bottom = 690.0
+texture = ExtResource("4")
+patch_margin_left = 80
+patch_margin_top = 80
+patch_margin_right = 80
+patch_margin_bottom = 80
+
+[node name="TitleLabel" type="Label" parent="ResultPanel" unique_id=821695312]
+layout_mode = 0
+offset_left = 84.0
+offset_top = 146.0
+offset_right = 724.0
+offset_bottom = 236.0
+theme_override_colors/font_color = Color(1, 0.35, 0.3, 1)
+theme_override_colors/font_shadow_color = Color(0.08, 0.02, 0.01, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.02, 0.01, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 38
+text = "YOU'VE BEEN
+DEFEATED!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RetryButton" type="TextureButton" parent="ResultPanel" unique_id=1151649020]
+layout_mode = 0
+offset_left = 293.0
+offset_top = 263.0
+offset_right = 533.0
+offset_bottom = 338.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ButtonLabel" type="Label" parent="ResultPanel/RetryButton" unique_id=333417115]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_right = -7.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 22
+text = "RETRY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VillageButton" type="TextureButton" parent="ResultPanel" unique_id=424331786]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 376.0
+offset_right = 534.0
+offset_bottom = 451.0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ButtonLabel" type="Label" parent="ResultPanel/VillageButton" unique_id=140159915]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 2.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 20
+text = "BACK TO VILLAGE"
+horizontal_alignment = 1
+vertical_alignment = 1

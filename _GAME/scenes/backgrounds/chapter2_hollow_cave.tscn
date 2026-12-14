@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c6s6r1jq1xm3l"]
+
+[ext_resource type="Texture2D" uid="uid://c55tupfwbagq4" path="res://assets/battle/bg/chapter2_hollow_cave_bg.webp" id="1_kepny"]
+
+[node name="Chapter2HollowCave" type="Control" unique_id=1806690416]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CaveBackdrop" type="TextureRect" parent="." unique_id=777670415]
+texture_filter = 1
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1_kepny")
+expand_mode = 1

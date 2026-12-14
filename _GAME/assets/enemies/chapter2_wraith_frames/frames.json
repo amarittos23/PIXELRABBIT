@@ -1,0 +1,41 @@
+{
+  "idle": [
+    "idle_00.png",
+    "idle_01.png",
+    "idle_02.png",
+    "idle_03.png",
+    "idle_04.png",
+    "idle_05.png"
+  ],
+  "walk": [
+    "walk_00.png",
+    "walk_01.png",
+    "walk_02.png",
+    "walk_03.png",
+    "walk_04.png",
+    "walk_05.png",
+    "walk_06.png"
+  ],
+  "run": [
+    "run_00.png",
+    "run_01.png",
+    "run_02.png",
+    "run_03.png",
+    "run_04.png",
+    "run_05.png",
+    "run_06.png"
+  ],
+  "attack_1": [
+    "attack_1_00.png",
+    "attack_1_01.png",
+    "attack_1_02.png",
+    "attack_1_03.png",
+    "attack_1_04.png"
+  ],
+  "attack_2": [
+    "attack_2_00.png",
+    "attack_2_01.png",
+    "attack_2_02.png",
+    "attack_2_03.png"
+  ]
+}

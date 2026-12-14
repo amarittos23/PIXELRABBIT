@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://clcb7ev1xrkog"]
+
+[ext_resource type="SpriteFrames" uid="uid://bn5i86awc8loy" path="res://assets/characters/sprite_frames/rabbitz_frames.tres" id="1"]
+
+[node name="Rabbitz" type="AnimatedSprite2D" unique_id=328003577]
+texture_filter = 1
+sprite_frames = ExtResource("1")
+animation = &"run"
+autoplay = "run"

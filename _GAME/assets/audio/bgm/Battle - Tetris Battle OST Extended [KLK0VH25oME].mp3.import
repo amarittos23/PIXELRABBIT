@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bdb3lpmynk8ne"
+path="res://.godot/imported/Battle - Tetris Battle OST Extended [KLK0VH25oME].mp3-9861a73ecf68b90c75030ad8e56c8f22.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Battle - Tetris Battle OST Extended [KLK0VH25oME].mp3"
+dest_files=["res://.godot/imported/Battle - Tetris Battle OST Extended [KLK0VH25oME].mp3-9861a73ecf68b90c75030ad8e56c8f22.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ddbbpb10u63x8"]
+
+[ext_resource type="Texture2D" uid="uid://dupg7k8pmijkt" path="res://assets/battle/bg/chapter4_frostfall_shrine_bg.webp" id="1_dpqd5"]
+
+[node name="Chapter4FrostfallShrine" type="Control" unique_id=344008536]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="FrozenSky" type="TextureRect" parent="." unique_id=1559245093]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 719.0
+texture = ExtResource("1_dpqd5")
+expand_mode = 1

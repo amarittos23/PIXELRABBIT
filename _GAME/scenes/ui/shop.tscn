@@ -1,0 +1,783 @@
+[gd_scene format=3 uid="uid://dotxpkn2dous2"]
+
+[ext_resource type="Script" uid="uid://byoj771pde0ma" path="res://scripts/ui/shop.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/themes/pixelrabbit_theme.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://djic28c38p7pe" path="res://assets/ui/90e50979-a017-4e59-85de-b04964329b43.webp" id="3_w0onq"]
+[ext_resource type="Texture2D" uid="uid://blkstauydftxf" path="res://assets/ui/a7bb5c0f-1b21-4365-985b-73ec7d392dcd.webp" id="5_pgdc1"]
+[ext_resource type="Texture2D" uid="uid://djq4ae3belq6c" path="res://assets/Buttons/button normal.svg" id="6_48xco"]
+[ext_resource type="Texture2D" uid="uid://b50av6w4agmue" path="res://assets/Buttons/button pressed.webp" id="7_y214k"]
+[ext_resource type="Texture2D" uid="uid://bwr1wsq7rb3xj" path="res://assets/Buttons/button hover.webp" id="8_w0onq"]
+[ext_resource type="Texture2D" uid="uid://b14p3cawdr5bt" path="res://assets/Buttons/e19824d6-cedc-49ba-9623-38fb6c6816e8.webp" id="12_4i4pj"]
+[ext_resource type="PackedScene" uid="uid://dtkebd3v5dske" path="res://scenes/characters/pigchant.tscn" id="30"]
+[ext_resource type="Texture2D" uid="uid://css7u5okbal3v" path="res://assets/ui/items/item_smoke_bomb.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://2303qrmlvuex" path="res://assets/ui/items/item_ice_trap.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://ggq8t67f4ts7" path="res://assets/ui/items/item_guardian_shield.png" id="35"]
+[ext_resource type="SpriteFrames" path="res://assets/ui/items/clover_sprite_frames.tres" id="37"]
+
+[node name="Shop" type="Control" unique_id=881224944]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+
+[node name="BackgroundArtwork" type="TextureRect" parent="." unique_id=1749162936]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_w0onq")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Pigchant" parent="BackgroundArtwork" unique_id=1148520205 instance=ExtResource("30")]
+position = Vector2(471, 256.00003)
+scale = Vector2(3.2915819, 3.2681444)
+animation = &"Idle"
+autoplay = "Idle"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2047689850]
+layout_mode = 0
+offset_left = -96.0
+offset_top = 69.0
+offset_right = 1047.0
+offset_bottom = 1093.0
+texture = ExtResource("5_pgdc1")
+
+[node name="ShopTitle" type="Label" parent="." unique_id=1058957301]
+layout_mode = 0
+offset_left = 346.0
+offset_top = 20.0
+offset_right = 906.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 31
+text = "PIGCHANT'S GENERAL STORE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card1" type="NinePatchRect" parent="." unique_id=410511832]
+layout_mode = 0
+offset_left = 109.0
+offset_top = 320.0
+offset_right = 317.0
+offset_bottom = 463.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card1" unique_id=1333022984]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 14.0
+offset_right = 234.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 17
+text = "CURSE POTION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Card1" unique_id=33542206]
+texture_filter = 1
+layout_mode = 0
+offset_left = 20.0
+offset_top = 45.0
+offset_right = 73.0
+offset_bottom = 89.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="Card1" unique_id=2140475502]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 30.0
+offset_right = 235.0
+offset_bottom = 95.0
+theme_override_font_sizes/font_size = 12
+text = "Reduces the rival’s next two clear scores by 25%."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card1" unique_id=604733308]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 83.0
+offset_right = 186.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 10
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card1" unique_id=1589891518]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 108.0
+offset_right = 94.0
+offset_bottom = 134.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card1/BuyButton" unique_id=1690528350]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 4.0
+offset_right = 48.0
+offset_bottom = 22.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card1" unique_id=1179005230]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 109.0
+offset_right = 182.0
+offset_bottom = 133.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card1/EquipButton" unique_id=1649567555]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 49.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card2" type="NinePatchRect" parent="." unique_id=880565232]
+layout_mode = 0
+offset_left = 365.0
+offset_top = 326.0
+offset_right = 576.0
+offset_bottom = 457.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card2" unique_id=38085513]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 237.0
+offset_bottom = 39.0
+theme_override_font_sizes/font_size = 17
+text = "SMOKE BOMB"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Card2" unique_id=675239196]
+texture_filter = 1
+layout_mode = 0
+offset_left = 24.0
+offset_top = 36.0
+offset_right = 78.0
+offset_bottom = 89.0
+texture = ExtResource("33")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="Card2" unique_id=1265387676]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 24.0
+offset_right = 212.0
+offset_bottom = 95.0
+theme_override_font_sizes/font_size = 12
+text = "Slows the rival’s placement tempo for 6 seconds."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card2" unique_id=1318453614]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 81.0
+offset_right = 192.0
+offset_bottom = 106.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card2" unique_id=2095080158]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 103.0
+offset_right = 94.0
+offset_bottom = 127.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card2/BuyButton" unique_id=802717417]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 3.0
+offset_right = 51.0
+offset_bottom = 21.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card2" unique_id=665239198]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 102.0
+offset_right = 181.0
+offset_bottom = 127.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card2/EquipButton" unique_id=1260908176]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 2.0
+offset_right = 58.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card3" type="NinePatchRect" parent="." unique_id=539100689]
+layout_mode = 0
+offset_left = 622.0
+offset_top = 310.0
+offset_right = 818.0
+offset_bottom = 453.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card3" unique_id=1313614725]
+layout_mode = 0
+offset_left = -23.0
+offset_top = 24.0
+offset_right = 206.0
+offset_bottom = 55.0
+theme_override_font_sizes/font_size = 17
+text = "ICE TRAP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Card3" unique_id=2087301573]
+texture_filter = 1
+layout_mode = 0
+offset_left = 16.0
+offset_top = 57.0
+offset_right = 70.0
+offset_bottom = 105.0
+texture = ExtResource("34")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="Card3" unique_id=1669354579]
+layout_mode = 0
+offset_left = 74.0
+offset_top = 40.0
+offset_right = 196.0
+offset_bottom = 111.0
+theme_override_font_sizes/font_size = 12
+text = "Freezes the rival board for 3 seconds."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card3" unique_id=853676238]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 96.0
+offset_right = 198.0
+offset_bottom = 121.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card3" unique_id=1626403062]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 120.0
+offset_right = 96.0
+offset_bottom = 143.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title2" type="Label" parent="Card3/BuyButton" unique_id=1735547884]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 51.0
+offset_bottom = 19.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card3" unique_id=615603227]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 119.0
+offset_right = 173.0
+offset_bottom = 142.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card3/EquipButton" unique_id=2019220764]
+layout_mode = 0
+offset_left = 7.0
+offset_right = 59.0
+offset_bottom = 18.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card4" type="NinePatchRect" parent="." unique_id=523506500]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 473.0
+offset_right = 298.0
+offset_bottom = 623.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card4" unique_id=1553788431]
+layout_mode = 0
+offset_left = 13.0
+offset_top = 19.0
+offset_right = 242.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 17
+text = "GUARDIAN SHIELD"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Card4" unique_id=1486681437]
+texture_filter = 1
+layout_mode = 0
+offset_left = 32.0
+offset_top = 44.0
+offset_right = 90.0
+offset_bottom = 97.0
+texture = ExtResource("35")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="Card4" unique_id=1709700768]
+layout_mode = 0
+offset_left = 97.0
+offset_top = 37.0
+offset_right = 197.0
+offset_bottom = 108.0
+theme_override_font_sizes/font_size = 12
+text = "Blocks one hostile item effect."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card4" unique_id=80359884]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 93.0
+offset_right = 181.0
+offset_bottom = 118.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card4" unique_id=1107880350]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 119.0
+offset_right = 84.0
+offset_bottom = 146.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title2" type="Label" parent="Card4/BuyButton" unique_id=1225882913]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 3.0
+offset_right = 50.0
+offset_bottom = 21.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card4" unique_id=849268395]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 119.0
+offset_right = 174.0
+offset_bottom = 146.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card4/EquipButton" unique_id=1411097710]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 2.0
+offset_right = 57.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card5" type="NinePatchRect" parent="." unique_id=1277826963]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 476.0
+offset_right = 589.0
+offset_bottom = 623.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card5" unique_id=1742952021]
+layout_mode = 0
+offset_top = 18.0
+offset_right = 229.0
+offset_bottom = 49.0
+theme_override_font_sizes/font_size = 17
+text = "FOCUS POTION"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="Card5" unique_id=266246487]
+texture_filter = 1
+layout_mode = 0
+offset_left = 30.0
+offset_top = 49.0
+offset_right = 88.0
+offset_bottom = 104.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="Card5" unique_id=1770683364]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 43.0
+offset_right = 199.0
+offset_bottom = 104.0
+theme_override_font_sizes/font_size = 12
+text = "Adds 10% to your clear score for 12 seconds."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card5" unique_id=1136845668]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 95.0
+offset_right = 201.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card5" unique_id=1115590163]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 119.0
+offset_right = 88.0
+offset_bottom = 143.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title2" type="Label" parent="Card5/BuyButton" unique_id=2111346719]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 2.0
+offset_right = 51.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card5" unique_id=1118979954]
+layout_mode = 0
+offset_left = 118.0
+offset_top = 118.0
+offset_right = 188.0
+offset_bottom = 142.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card5/EquipButton" unique_id=2008112375]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 1.0
+offset_right = 61.0
+offset_bottom = 19.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Card6" type="NinePatchRect" parent="." unique_id=2011326156]
+layout_mode = 0
+offset_left = 639.0
+offset_top = 485.0
+offset_right = 846.0
+offset_bottom = 632.0
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="Card6" unique_id=2111021831]
+layout_mode = 0
+offset_left = -30.0
+offset_top = 4.0
+offset_right = 199.0
+offset_bottom = 35.0
+theme_override_font_sizes/font_size = 17
+text = "LUCKY CLOVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="AnimatedSprite2D" parent="Card6" unique_id=1929551178]
+texture_filter = 1
+position = Vector2(34.000008, 66.00001)
+scale = Vector2(1.75, 1.75)
+sprite_frames = ExtResource("37")
+animation = &"spin_South"
+autoplay = "spin_South"
+
+[node name="Description" type="Label" parent="Card6" unique_id=1453589802]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 38.0
+offset_right = 182.0
+offset_bottom = 92.0
+theme_override_font_sizes/font_size = 12
+text = "Adds 40 points to your next line clear."
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Owned" type="Label" parent="Card6" unique_id=1312286674]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 83.0
+offset_right = 224.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "OWNED 0 • 35 COINS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BuyButton" type="TextureButton" parent="Card6" unique_id=619044551]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 109.0
+offset_right = 85.0
+offset_bottom = 135.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title2" type="Label" parent="Card6/BuyButton" unique_id=1407713395]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 1.0
+offset_right = 49.0
+offset_bottom = 19.0
+theme_override_font_sizes/font_size = 17
+text = "BUY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EquipButton" type="TextureButton" parent="Card6" unique_id=1040534999]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 108.0
+offset_right = 177.0
+offset_bottom = 134.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Title" type="Label" parent="Card6/EquipButton" unique_id=1470846773]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 3.0
+offset_right = 61.0
+offset_bottom = 21.0
+theme_override_font_sizes/font_size = 17
+text = "EQUIP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoadoutPanel" type="NinePatchRect" parent="." unique_id=1180762269]
+layout_mode = 0
+offset_left = 869.0
+offset_top = -11.0
+offset_right = 1281.0
+offset_bottom = 340.0
+texture = ExtResource("12_4i4pj")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="LoadoutLabel" type="Label" parent="LoadoutPanel" unique_id=1056382015]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 89.0
+offset_right = 351.0
+offset_bottom = 236.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "EQUIPPED ITEMS
+SLOT 1 — EMPTY
+SLOT 2 — EMPTY
+SLOT 3 — EMPTY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ClearLastButton" type="TextureButton" parent="LoadoutPanel" unique_id=2024838421]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 230.0
+offset_right = 284.0
+offset_bottom = 269.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ShopTitle" type="Label" parent="LoadoutPanel/ClearLastButton" unique_id=664920743]
+layout_mode = 0
+offset_left = -3.0
+offset_top = -5.0
+offset_right = 156.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 14
+text = "CLEAR LAST SLOT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Notice" type="Label" parent="." unique_id=1547875783]
+layout_mode = 0
+offset_left = 58.0
+offset_top = 660.0
+offset_right = 888.0
+offset_bottom = 713.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+autowrap_mode = 3
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=1429760960]
+layout_mode = 0
+offset_left = 1027.0
+offset_top = 618.0
+offset_right = 1241.0
+offset_bottom = 692.0
+texture_normal = ExtResource("6_48xco")
+texture_pressed = ExtResource("7_y214k")
+texture_hover = ExtResource("8_w0onq")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="ShopTitle" type="Label" parent="BackButton" unique_id=2126068550]
+layout_mode = 0
+offset_left = 37.0
+offset_top = 11.0
+offset_right = 189.0
+offset_bottom = 60.0
+theme_override_font_sizes/font_size = 20
+text = "BACK TO 
+VILLAGE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect2" type="NinePatchRect" parent="." unique_id=1180713963]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 31.0
+offset_right = 331.0
+offset_bottom = 160.0
+texture = ExtResource("12_4i4pj")
+
+[node name="InventoryLabel" type="Label" parent="TextureRect2" unique_id=691165183]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 60.0
+offset_right = 222.0
+offset_bottom = 97.0
+theme_override_font_sizes/font_size = 16
+text = "INVENTORY: 
+0 ITEM"
+
+[node name="MoneyLabel" type="Label" parent="TextureRect2" unique_id=1819733746]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 32.0
+offset_right = 240.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "COINS: 0"

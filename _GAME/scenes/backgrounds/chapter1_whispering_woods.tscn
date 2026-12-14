@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://lojcmb8ogu62"]
+
+[ext_resource type="Texture2D" uid="uid://ci6f2khmkbco5" path="res://assets/environment/e90b03bb-e822-4602-a921-aef0a642bec8.webp" id="1_03a3x"]
+
+[node name="Chapter1WhisperingWoods" type="Control" unique_id=2003642428]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="background" type="TextureRect" parent="." unique_id=99227803]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+texture = ExtResource("1_03a3x")
+expand_mode = 1

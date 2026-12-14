@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c4x4s47eyaywx"]
+
+[ext_resource type="SpriteFrames" uid="uid://d0fle6tdpdd2w" path="res://assets/characters/sprite_frames/mantiquest_frames.tres" id="1"]
+
+[node name="Mantiquest" type="AnimatedSprite2D" unique_id=1976925065]
+texture_filter = 1
+position = Vector2(-515.5, -520)
+scale = Vector2(3.0136719, 3.03125)
+sprite_frames = ExtResource("1")
+animation = &"Fly"
+autoplay = "Fly"

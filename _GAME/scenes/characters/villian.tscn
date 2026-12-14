@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bfkpkftp56m5b"]
+
+[ext_resource type="SpriteFrames" uid="uid://ul2f036jlc85" path="res://assets/characters/sprite_frames/villian_frames.tres" id="1"]
+
+[node name="Villian" type="AnimatedSprite2D" unique_id=665269588]
+texture_filter = 1
+sprite_frames = ExtResource("1")
+animation = &"run"
+autoplay = "run"

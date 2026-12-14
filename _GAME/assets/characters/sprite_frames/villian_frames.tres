@@ -1,0 +1,204 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ul2f036jlc85"]
+
+[ext_resource type="Texture2D" uid="uid://edjrudcv125b" path="res://assets/characters/frames/villian/idle/00.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8r5ggv8r6wi5" path="res://assets/characters/frames/villian/idle/01.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://ji4gocgcq6kd" path="res://assets/characters/frames/villian/idle/02.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://785kennlly41" path="res://assets/characters/frames/villian/idle/03.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://daxehh64bdpxv" path="res://assets/characters/frames/villian/idle/04.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://ba7bcp74nvyg4" path="res://assets/characters/frames/villian/walk/00.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://blpt172hsfe8s" path="res://assets/characters/frames/villian/walk/01.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://cmjfk424ehtx4" path="res://assets/characters/frames/villian/walk/02.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://dq27rfem0hx1w" path="res://assets/characters/frames/villian/walk/03.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dihnd01r6bumk" path="res://assets/characters/frames/villian/walk/04.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://d1mcp07ng4sd" path="res://assets/characters/frames/villian/walk/05.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://ble273r7pgwum" path="res://assets/characters/frames/villian/walk/06.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://cxk04f80aktk4" path="res://assets/characters/frames/villian/walk/07.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://464tfxuewruf" path="res://assets/characters/frames/villian/jump/00.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://be5ps2rojwfl5" path="res://assets/characters/frames/villian/jump/01.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://culndalsbrwld" path="res://assets/characters/frames/villian/jump/02.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://ddp3mmcg8sdk7" path="res://assets/characters/frames/villian/jump/03.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://ch0d4i7poclx4" path="res://assets/characters/frames/villian/attack/00.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://dj1acf28eqr0q" path="res://assets/characters/frames/villian/attack/01.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://qaseomsc8qxv" path="res://assets/characters/frames/villian/run/8dc5fae8-fe72-4761-b2c2-9e2b19cf088a.webp" id="25_ol7vs"]
+[ext_resource type="Texture2D" uid="uid://cjs45s4wggf4s" path="res://assets/characters/frames/villian/attack/02.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://bn82566o41f3d" path="res://assets/characters/frames/villian/attack/03.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://el8pe67erqmt" path="res://assets/characters/frames/villian/attack/04.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bmk7k7rapwdq3" path="res://assets/characters/frames/villian/attack/05.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://f21x3wkvcdi6" path="res://assets/characters/frames/villian/hurt/00.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://bkjeckd2p0iks" path="res://assets/characters/frames/villian/hurt/01.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://dh0aycg82680d" path="res://assets/characters/frames/villian/hurt/02.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://c8o4qqfd5ql5r" path="res://assets/characters/frames/villian/hurt/03.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://dinfa2ahb2djj" path="res://assets/characters/frames/villian/death/00.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://cogv3waff0kfl" path="res://assets/characters/frames/villian/death/01.png" id="35"]
+[ext_resource type="Texture2D" uid="uid://b7hvepqm74r46" path="res://assets/characters/frames/villian/death/02.png" id="36"]
+[ext_resource type="Texture2D" uid="uid://ba42vxooyj3ii" path="res://assets/characters/frames/villian/death/03.png" id="37"]
+[ext_resource type="Texture2D" uid="uid://dmwfgh5i8uqlx" path="res://assets/characters/frames/villian/death/04.png" id="38"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pkvuv"]
+atlas = ExtResource("25_ol7vs")
+region = Rect2(168, 0, 168, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_knfgh"]
+atlas = ExtResource("25_ol7vs")
+region = Rect2(336, 0, 168, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u3slr"]
+atlas = ExtResource("25_ol7vs")
+region = Rect2(504, 0, 168, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nuv0k"]
+atlas = ExtResource("25_ol7vs")
+region = Rect2(672, 0, 168, 756)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o560t"]
+atlas = ExtResource("25_ol7vs")
+region = Rect2(840, 0, 168, 756)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38")
+}],
+"loop": 0,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}],
+"loop": 0,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pkvuv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_knfgh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u3slr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nuv0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o560t")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]

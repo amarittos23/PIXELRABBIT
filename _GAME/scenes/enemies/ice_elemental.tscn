@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://ceybeqdwisevc"]
+
+[ext_resource type="SpriteFrames" path="res://assets/enemies/ice_golem_frames.tres" id="1"]
+
+[node name="IceGolem" type="AnimatedSprite2D"]
+texture_filter = 1
+centered = true
+sprite_frames = ExtResource("1")
+animation = &"idle"
+autoplay = "idle"

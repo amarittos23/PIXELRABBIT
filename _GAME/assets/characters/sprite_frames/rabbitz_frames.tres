@@ -1,0 +1,172 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bn5i86awc8loy"]
+
+[ext_resource type="Texture2D" uid="uid://lnyktyhemey0" path="res://assets/characters/frames/rabbitz/walk/00.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://xoj0tvc0dqej" path="res://assets/characters/frames/rabbitz/walk/01.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://y2kaqipaxx8k" path="res://assets/characters/frames/rabbitz/walk/02.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://ce7gophftv5uy" path="res://assets/characters/frames/rabbitz/walk/03.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://qwcaefvs3tbs" path="res://assets/characters/frames/rabbitz/walk/04.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://hqe4yvyli5re" path="res://assets/characters/frames/rabbitz/walk/05.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://boefhqy5t6bvh" path="res://assets/characters/frames/rabbitz/jump/00.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://ddl25phe5au24" path="res://assets/characters/frames/rabbitz/jump/01.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://1b8n58heniaw" path="res://assets/characters/frames/rabbitz/jump/02.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://bd0ajmn2gx3fi" path="res://assets/characters/frames/rabbitz/jump/03.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://dikkuoaiys16a" path="res://assets/characters/frames/rabbitz/jump/04.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://35yifjjmugfj" path="res://assets/characters/frames/rabbitz/jump/05.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://dnor6780crgo0" path="res://assets/characters/frames/rabbitz/jump/06.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://cj6dqg0ka8s3q" path="res://assets/characters/frames/rabbitz/run/00.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://c5rgwm5v3trxy" path="res://assets/characters/frames/rabbitz/run/01.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://vtqvg7632nbj" path="res://assets/characters/frames/rabbitz/run/02.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://da6hpnfofm2w8" path="res://assets/characters/frames/rabbitz/run/03.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://re1autue83kd" path="res://assets/characters/frames/rabbitz/run/04.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://wnvse2dt0fqf" path="res://assets/characters/frames/rabbitz/run/05.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://b7aax0xesn2ri" path="res://assets/characters/frames/rabbitz/attack/00.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://cd6o2em15400t" path="res://assets/characters/frames/rabbitz/attack/01.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://bk3prhdhfdsnk" path="res://assets/characters/frames/rabbitz/attack/02.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://b8rifnrf3su0b" path="res://assets/characters/frames/rabbitz/attack/03.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://4nrsbnfn351f" path="res://assets/characters/frames/rabbitz/attack/04.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://8pfibltqns1c" path="res://assets/characters/frames/rabbitz/attack/05.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://b5xd10tdfx5n0" path="res://assets/characters/frames/rabbitz/attack/06.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://6n5aldqxfrbb" path="res://assets/characters/frames/rabbitz/attack/07.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://d26vpvnpgemkq" path="res://assets/characters/frames/rabbitz/attack/08.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://bro7o6u5jcwyt" path="res://assets/characters/frames/rabbitz/attack/09.png" id="33"]
+[ext_resource type="Texture2D" uid="uid://cll6oap0aa8y5" path="res://assets/characters/frames/rabbitz/attack/10.png" id="34"]
+[ext_resource type="Texture2D" uid="uid://bkg523pebbjk4" path="res://assets/characters/frames/rabbitz/attack/11.png" id="35"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]

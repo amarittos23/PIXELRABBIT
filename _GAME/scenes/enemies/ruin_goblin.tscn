@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bm6y83u8hrg71"]
+
+[ext_resource type="SpriteFrames" uid="uid://cydnqdqk5ay2e" path="res://assets/enemies/ruin_goblin_frames.tres" id="1"]
+
+[node name="RuinGoblin" type="AnimatedSprite2D" unique_id=1777145468]
+texture_filter = 1
+position = Vector2(0, 0.9999981)
+scale = Vector2(0.8385417, 0.85096157)
+sprite_frames = ExtResource("1")
+animation = &"idle"
+autoplay = "idle"

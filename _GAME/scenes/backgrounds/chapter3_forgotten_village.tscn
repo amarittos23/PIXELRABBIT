@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://0c81mxn0bkf3"]
+
+[ext_resource type="Texture2D" uid="uid://bygsxlb4s8ho5" path="res://assets/battle/bg/chapter3_forgotten_village_bg.webp" id="1_0rqtf"]
+
+[node name="Chapter3ForgottenVillage" type="Control" unique_id=936528574]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="AutumnVillageBackdrop" type="TextureRect" parent="." unique_id=464430068]
+texture_filter = 1
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1_0rqtf")
+expand_mode = 1
+stretch_mode = 6

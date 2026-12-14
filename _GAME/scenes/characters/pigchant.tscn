@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dtkebd3v5dske"]
+
+[ext_resource type="SpriteFrames" uid="uid://exftevcv1abi" path="res://assets/characters/sprite_frames/pigchant_frames.tres" id="1"]
+
+[node name="Pigchant" type="AnimatedSprite2D" unique_id=296714800]
+texture_filter = 1
+sprite_frames = ExtResource("1")
+animation = &"run"
+autoplay = "run"

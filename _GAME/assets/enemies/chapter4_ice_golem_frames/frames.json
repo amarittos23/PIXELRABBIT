@@ -1,0 +1,32 @@
+{
+  "attack": [
+    "attack_00.png",
+    "attack_01.png",
+    "attack_02.png",
+    "attack_03.png"
+  ],
+  "death": [
+    "death_00.png",
+    "death_01.png",
+    "death_02.png",
+    "death_03.png",
+    "death_04.png"
+  ],
+  "hurt": [
+    "hurt_00.png",
+    "hurt_01.png"
+  ],
+  "idle": [
+    "idle_00.png",
+    "idle_01.png",
+    "idle_02.png",
+    "idle_03.png"
+  ],
+  "walk": [
+    "walk_00.png",
+    "walk_01.png",
+    "walk_02.png",
+    "walk_03.png",
+    "walk_04.png"
+  ]
+}

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d3pfw13sio10b"]
+
+[ext_resource type="Texture2D" uid="uid://0bpni1snvfh" path="res://assets/battle/bg/chapter5_dark_keep_bg.webp" id="1_j45yc"]
+
+[node name="Chapter5DarkKeep" type="Control" unique_id=272783024]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="background" type="TextureRect" parent="." unique_id=787923386]
+layout_mode = 0
+offset_right = 1279.0
+offset_bottom = 719.0
+texture = ExtResource("1_j45yc")

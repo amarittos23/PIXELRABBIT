@@ -1,0 +1,479 @@
+[gd_scene format=3 uid="uid://cnmn1oimlwsdr"]
+
+[ext_resource type="Script" uid="uid://b8y4vyaho4jlp" path="res://scripts/ui/adventure_map.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/themes/pixelrabbit_theme.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://6l3f5g81p6sa" path="res://assets/backgrounds/946872174_5258036201089643_2617722911858117051_n.jpg" id="3_aytrm"]
+[ext_resource type="Texture2D" uid="uid://c1edapigrd4h1" path="res://assets/backgrounds/948649402_1852599516403900_112722000633212009_n.png" id="4_m27om"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/moss_slime.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/cave_wraith.tscn" id="6"]
+[ext_resource type="Texture2D" uid="uid://djq4ae3belq6c" path="res://assets/Buttons/button normal.svg" id="6_m27om"]
+[ext_resource type="PackedScene" uid="uid://bm6y83u8hrg71" path="res://scenes/enemies/ruin_goblin.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://b50av6w4agmue" path="res://assets/Buttons/button pressed.webp" id="7_wc31e"]
+[ext_resource type="PackedScene" uid="uid://ceybeqdwisevc" path="res://scenes/enemies/ice_elemental.tscn" id="8"]
+[ext_resource type="Texture2D" uid="uid://bwr1wsq7rb3xj" path="res://assets/Buttons/button hover.webp" id="8_ub3ft"]
+[ext_resource type="PackedScene" uid="uid://bfkpkftp56m5b" path="res://scenes/characters/villian.tscn" id="9"]
+[ext_resource type="Texture2D" uid="uid://73dm8wditifh" path="res://assets/backgrounds/952240850_2164526040851018_8874624081733393293_n.png" id="9_wc31e"]
+[ext_resource type="Texture2D" uid="uid://bydqfq0ot8els" path="res://assets/backgrounds/945735044_1194264546393168_3687796768114116906_n.png" id="11_ub3ft"]
+[ext_resource type="Texture2D" uid="uid://qfoo3v5sgi4d" path="res://assets/backgrounds/950555304_1196670826227978_7005167625808487975_n.png" id="13_jwd4h"]
+[ext_resource type="Texture2D" uid="uid://xvfkpu4mm88e" path="res://assets/backgrounds/946718561_1866035334708753_6814049685570033625_n.png" id="15_nnokw"]
+
+[node name="AdventureMap" type="Control" unique_id=1683341751]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3")
+script = ExtResource("1")
+chapter_1_description = ""
+chapter_2_description = ""
+chapter_3_description = ""
+chapter_4_description = ""
+chapter_5_description = ""
+
+[node name="BackgroundArtwork" type="TextureRect" parent="." unique_id=1872623147]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_aytrm")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MapHeader" type="NinePatchRect" parent="." unique_id=660548868]
+layout_mode = 0
+offset_left = 205.0
+offset_top = 22.0
+offset_right = 1058.0
+offset_bottom = 120.0
+texture = ExtResource("6_m27om")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Title" type="Label" parent="MapHeader" unique_id=355121002]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 8.0
+offset_right = 702.0
+offset_bottom = 55.0
+theme_override_colors/font_color = Color(1, 0.84, 0.42, 1)
+theme_override_colors/font_outline_color = Color(0.1, 0.06, 0.035, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 34
+text = "THE ADVENTURE MAP"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="MapHeader" unique_id=521849516]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 52.0
+offset_right = 774.0
+offset_bottom = 79.0
+theme_override_colors/font_color = Color(18.892157, 18.892157, 18.892157, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 26
+text = "Five lands. Five score races. One path home."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Chapter1" type="NinePatchRect" parent="." unique_id=21101570]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 140.0
+offset_right = 483.0
+offset_bottom = 353.0
+texture = ExtResource("4_m27om")
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2
+
+[node name="Enemy" parent="Chapter1" unique_id=1032931312 instance=ExtResource("5")]
+position = Vector2(115, 115)
+scale = Vector2(0.75, 0.75)
+
+[node name="Title" type="Label" parent="Chapter1" unique_id=925979396]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 36.0
+offset_right = 315.0
+offset_bottom = 81.0
+theme_override_colors/font_color = Color(0, 18.892157, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "CHAPTER 1 — WHISPERING WOODS"
+autowrap_mode = 3
+
+[node name="Details" type="Label" parent="Chapter1" unique_id=787704323]
+layout_mode = 0
+offset_left = 194.0
+offset_top = 96.0
+offset_right = 314.0
+offset_bottom = 137.0
+theme_override_font_sizes/font_size = 15
+text = "MOSS SLIME
+TARGET 1,500"
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="Chapter1" unique_id=730374526]
+layout_mode = 0
+offset_left = 169.0
+offset_top = 147.0
+offset_right = 248.0
+offset_bottom = 165.0
+theme_override_colors/font_color = Color(0, 1, 0.16666651, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+text = "AVAILABLE"
+
+[node name="EnterButton" type="TextureButton" parent="Chapter1" unique_id=1894643547]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 142.0
+offset_right = 336.0
+offset_bottom = 167.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="Chapter1/EnterButton" unique_id=475523099]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 3.0
+offset_right = 71.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 15
+text = "ENTER"
+autowrap_mode = 3
+
+[node name="Chapter2" type="NinePatchRect" parent="." unique_id=1439234027]
+layout_mode = 0
+offset_left = 455.0
+offset_top = 170.0
+offset_right = 900.0
+offset_bottom = 398.0
+texture = ExtResource("9_wc31e")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Enemy" parent="Chapter2" unique_id=1227240976 instance=ExtResource("6")]
+position = Vector2(107, 123)
+scale = Vector2(0.6796875, 0.6022726)
+animation = &"walk"
+
+[node name="Title" type="Label" parent="Chapter2" unique_id=745575523]
+layout_mode = 0
+offset_left = 141.0
+offset_top = 49.0
+offset_right = 368.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.2034998, 0.19, 1, 1)
+theme_override_font_sizes/font_size = 17
+text = "CHAPTER 2 — HOLLOW CAVE"
+autowrap_mode = 3
+
+[node name="Details" type="Label" parent="Chapter2" unique_id=568054320]
+layout_mode = 0
+offset_left = 202.0
+offset_top = 91.0
+offset_right = 330.0
+offset_bottom = 132.0
+theme_override_font_sizes/font_size = 15
+text = "CAVE WRAITH
+TARGET 2,000"
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="Chapter2" unique_id=1514885011]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 144.0
+offset_right = 237.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+text = "LOCKED"
+
+[node name="EnterButton" type="TextureButton" parent="Chapter2" unique_id=1378798778]
+layout_mode = 0
+offset_left = 251.0
+offset_top = 140.0
+offset_right = 323.0
+offset_bottom = 165.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="Chapter2/EnterButton" unique_id=694123898]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 3.0
+offset_right = 66.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 15
+text = "ENTER"
+autowrap_mode = 3
+
+[node name="Chapter3" type="NinePatchRect" parent="." unique_id=2086601794]
+layout_mode = 0
+offset_left = 886.0
+offset_top = 104.0
+offset_right = 1276.0
+offset_bottom = 305.0
+texture = ExtResource("11_ub3ft")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Enemy" parent="Chapter3" unique_id=995271215 instance=ExtResource("7")]
+position = Vector2(104.000015, 109)
+scale = Vector2(0.47114542, 0.39457175)
+
+[node name="Title" type="Label" parent="Chapter3" unique_id=1233356242]
+layout_mode = 0
+offset_left = 146.0
+offset_top = 43.0
+offset_right = 333.0
+offset_bottom = 88.0
+theme_override_colors/font_color = Color(0.75, 0.402, 0.030000016, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "CHAPTER 3 — FORGOTTEN VILLAGE"
+autowrap_mode = 3
+
+[node name="Details" type="Label" parent="Chapter3" unique_id=549320421]
+layout_mode = 0
+offset_left = 160.0
+offset_top = 89.0
+offset_right = 274.0
+offset_bottom = 124.0
+theme_override_font_sizes/font_size = 15
+text = "RUIN GOBLIN
+TARGET 2,500"
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="Chapter3" unique_id=2028770224]
+layout_mode = 0
+offset_left = 167.0
+offset_top = 131.0
+offset_right = 223.0
+offset_bottom = 147.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+text = "LOCKED"
+
+[node name="EnterButton" type="TextureButton" parent="Chapter3" unique_id=2105051529]
+layout_mode = 0
+offset_left = 225.0
+offset_top = 128.0
+offset_right = 296.0
+offset_bottom = 152.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="Chapter3/EnterButton" unique_id=709426145]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 4.0
+offset_right = 64.0
+offset_bottom = 21.0
+theme_override_font_sizes/font_size = 15
+text = "ENTER"
+autowrap_mode = 3
+
+[node name="Chapter4" type="NinePatchRect" parent="." unique_id=108939868]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 446.0
+offset_right = 392.0
+offset_bottom = 636.0
+texture = ExtResource("13_jwd4h")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Enemy" parent="Chapter4" unique_id=488872175 instance=ExtResource("8")]
+position = Vector2(104, 103)
+scale = Vector2(1.05, 1.05)
+
+[node name="Title" type="Label" parent="Chapter4" unique_id=429703527]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 38.0
+offset_right = 308.0
+offset_bottom = 83.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "CHAPTER 4 — FROSTFALL SHRINE"
+autowrap_mode = 3
+
+[node name="Details" type="Label" parent="Chapter4" unique_id=665232734]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 82.0
+offset_right = 289.0
+offset_bottom = 119.0
+theme_override_colors/font_color = Color(0, 3.363271, 6.14099, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "ICE ELEMENTAL
+TARGET 3,000"
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="Chapter4" unique_id=1505230955]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 124.0
+offset_right = 188.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+text = "LOCKED"
+
+[node name="EnterButton" type="TextureButton" parent="Chapter4" unique_id=29327456]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 121.0
+offset_right = 273.0
+offset_bottom = 144.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="Chapter4/EnterButton" unique_id=340144137]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 2.0
+offset_right = 67.0
+offset_bottom = 19.0
+theme_override_font_sizes/font_size = 15
+text = "ENTER"
+autowrap_mode = 3
+
+[node name="Chapter5" type="NinePatchRect" parent="." unique_id=1568127948]
+layout_mode = 0
+offset_left = 680.0
+offset_top = 398.0
+offset_right = 1181.0
+offset_bottom = 650.0
+texture = ExtResource("15_nnokw")
+patch_margin_left = 12
+patch_margin_top = 12
+patch_margin_right = 12
+patch_margin_bottom = 12
+
+[node name="Enemy" parent="Chapter5" unique_id=2112891308 instance=ExtResource("9")]
+position = Vector2(136.99997, 141.00002)
+scale = Vector2(0.34327394, 0.31542075)
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Title" type="Label" parent="Chapter5" unique_id=2099945838]
+layout_mode = 0
+offset_left = 153.0
+offset_top = 68.0
+offset_right = 380.0
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 17
+text = "CHAPTER 5 — DARK KEEP"
+autowrap_mode = 3
+
+[node name="Details" type="Label" parent="Chapter5" unique_id=138930057]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 118.0
+offset_right = 381.0
+offset_bottom = 155.0
+theme_override_font_sizes/font_size = 15
+text = "VILLIAN
+TARGET 3,500"
+autowrap_mode = 3
+
+[node name="Status" type="Label" parent="Chapter5" unique_id=1601501352]
+layout_mode = 0
+offset_left = 236.0
+offset_top = 173.0
+offset_right = 286.0
+offset_bottom = 189.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 13
+text = "LOCKED"
+
+[node name="EnterButton" type="TextureButton" parent="Chapter5" unique_id=2124489424]
+layout_mode = 0
+offset_left = 294.0
+offset_top = 168.0
+offset_right = 393.0
+offset_bottom = 195.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="Chapter5/EnterButton" unique_id=1253486238]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 5.0
+offset_right = 79.0
+offset_bottom = 22.0
+theme_override_font_sizes/font_size = 15
+text = "ENTER"
+autowrap_mode = 3
+
+[node name="BackButton" type="TextureButton" parent="." unique_id=2057273293]
+layout_mode = 0
+offset_left = 1006.0
+offset_top = 620.0
+offset_right = 1234.0
+offset_bottom = 674.0
+texture_normal = ExtResource("6_m27om")
+texture_pressed = ExtResource("7_wc31e")
+texture_hover = ExtResource("8_ub3ft")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Details" type="Label" parent="BackButton" unique_id=2097655734]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 14.0
+offset_right = 206.0
+offset_bottom = 37.0
+theme_override_font_sizes/font_size = 20
+text = "BACK TO VILLAGE"
+autowrap_mode = 3
+
+[node name="MapFeedbackLabel" type="Label" parent="." unique_id=2059100101]
+z_index = 100
+layout_mode = 0
+offset_left = 210.0
+offset_top = 664.0
+offset_right = 980.0
+offset_bottom = 710.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.04, 0.02, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1

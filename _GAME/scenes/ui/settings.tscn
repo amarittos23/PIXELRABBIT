@@ -1,0 +1,649 @@
+[gd_scene format=3 uid="uid://da1exmgafwrn6"]
+
+[ext_resource type="Script" uid="uid://cpt66byvrrcf3" path="res://scripts/ui/settings.gd" id="1"]
+[ext_resource type="Theme" path="res://assets/themes/pixelrabbit_theme.tres" id="2"]
+[ext_resource type="Texture2D" uid="uid://5omobksnog16" path="res://assets/ui/360_F_699597569_29Kfh8oYvNFweONelrxgboM92IlUeLgW.jpg" id="3"]
+[ext_resource type="Texture2D" uid="uid://b14p3cawdr5bt" path="res://assets/Buttons/e19824d6-cedc-49ba-9623-38fb6c6816e8.webp" id="4"]
+[ext_resource type="Texture2D" uid="uid://djq4ae3belq6c" path="res://assets/Buttons/button normal.svg" id="5"]
+[ext_resource type="Texture2D" uid="uid://b50av6w4agmue" path="res://assets/Buttons/button pressed.webp" id="6"]
+[ext_resource type="Texture2D" uid="uid://bwr1wsq7rb3xj" path="res://assets/Buttons/button hover.webp" id="7"]
+
+[node name="Settings" type="Control" unique_id=2011507063]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2")
+script = ExtResource("1")
+
+[node name="BackgroundArtwork" type="TextureRect" parent="." unique_id=1171992061]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SettingsPanel" type="NinePatchRect" parent="." unique_id=2057663695]
+layout_mode = 0
+offset_left = -345.0
+offset_top = -237.0
+offset_right = 1631.0
+offset_bottom = 946.0
+texture = ExtResource("4")
+patch_margin_left = 54
+patch_margin_top = 54
+patch_margin_right = 54
+patch_margin_bottom = 54
+
+[node name="Title" type="Label" parent="." unique_id=1747011254]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 11.0
+offset_right = 848.0
+offset_bottom = 61.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.9411765)
+theme_override_font_sizes/font_size = 40
+text = "SETTINGS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioTitle" type="Label" parent="." unique_id=966573719]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 112.0
+offset_right = 550.0
+offset_bottom = 148.0
+theme_override_font_sizes/font_size = 22
+text = "AUDIO & DISPLAY"
+horizontal_alignment = 1
+
+[node name="MusicCaption" type="Label" parent="." unique_id=851168073]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 168.0
+offset_right = 320.0
+offset_bottom = 205.0
+text = "MUSIC VOLUME"
+vertical_alignment = 1
+
+[node name="MusicMinus" type="TextureButton" parent="." unique_id=1629012163]
+layout_mode = 0
+offset_left = 335.0
+offset_top = 164.0
+offset_right = 385.0
+offset_bottom = 208.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="MusicMinus" unique_id=1972415302]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 44.0
+text = "-"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicValue" type="Label" parent="." unique_id=36246921]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 168.0
+offset_right = 455.0
+offset_bottom = 205.0
+text = "80%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MusicPlus" type="TextureButton" parent="." unique_id=553541155]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 164.0
+offset_right = 515.0
+offset_bottom = 208.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="MusicPlus" unique_id=293174449]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 44.0
+text = "+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SfxCaption" type="Label" parent="." unique_id=659901274]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 224.0
+offset_right = 320.0
+offset_bottom = 261.0
+text = "SFX VOLUME"
+vertical_alignment = 1
+
+[node name="SfxMinus" type="TextureButton" parent="." unique_id=1926940629]
+layout_mode = 0
+offset_left = 335.0
+offset_top = 220.0
+offset_right = 385.0
+offset_bottom = 264.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="SfxMinus" unique_id=465442592]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 44.0
+text = "-"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SfxValue" type="Label" parent="." unique_id=515056293]
+layout_mode = 0
+offset_left = 390.0
+offset_top = 224.0
+offset_right = 455.0
+offset_bottom = 261.0
+text = "90%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SfxPlus" type="TextureButton" parent="." unique_id=132217597]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 220.0
+offset_right = 515.0
+offset_bottom = 264.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="SfxPlus" unique_id=1017485646]
+layout_mode = 0
+offset_right = 50.0
+offset_bottom = 44.0
+text = "+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FullscreenToggle" type="TextureButton" parent="." unique_id=1376080931]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 300.0
+offset_right = 428.0
+offset_bottom = 362.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+texture_disabled = ExtResource("6")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="FullscreenToggle" unique_id=1321324223]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 4.0
+offset_right = 276.0
+offset_bottom = 54.0
+text = "FULLSCREEN: OFF"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AutoPauseToggle" type="TextureButton" parent="." unique_id=669325948]
+layout_mode = 0
+offset_left = 143.0
+offset_top = 368.0
+offset_right = 430.0
+offset_bottom = 431.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+texture_disabled = ExtResource("6")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="AutoPauseToggle" unique_id=1967237611]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 8.0
+offset_right = 266.0
+offset_bottom = 52.0
+text = "AUTO-PAUSE: ON"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MotionToggle" type="TextureButton" parent="." unique_id=1933477499]
+layout_mode = 0
+offset_left = 145.0
+offset_top = 439.0
+offset_right = 428.0
+offset_bottom = 496.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+texture_disabled = ExtResource("6")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Label" type="Label" parent="MotionToggle" unique_id=1406480033]
+layout_mode = 0
+offset_left = 9.0
+offset_top = 3.0
+offset_right = 264.0
+offset_bottom = 47.0
+text = "REDUCE MOTION: OFF"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Keybinds" type="Control" parent="." unique_id=1076818258]
+anchors_preset = 0
+offset_left = 650.0
+offset_top = 105.0
+offset_right = 1150.0
+offset_bottom = 610.0
+
+[node name="KTitle" type="Label" parent="Keybinds" unique_id=771768859]
+layout_mode = 0
+offset_right = 500.0
+offset_bottom = 40.0
+text = "KEYBINDS  •  CLICK A KEY BUTTON TO REBIND"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="move_left" type="Control" parent="Keybinds" unique_id=1228746149]
+anchors_preset = 0
+offset_top = 48.0
+offset_right = 500.0
+offset_bottom = 86.0
+
+[node name="L" type="Label" parent="Keybinds/move_left" unique_id=1865124922]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "MOVE LEFT"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/move_left" unique_id=1459853251]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/move_left/RebindButton" unique_id=1736296560]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="move_right" type="Control" parent="Keybinds" unique_id=845396146]
+anchors_preset = 0
+offset_top = 91.0
+offset_right = 500.0
+offset_bottom = 129.0
+
+[node name="L" type="Label" parent="Keybinds/move_right" unique_id=2109972840]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "MOVE RIGHT"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/move_right" unique_id=173552458]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/move_right/RebindButton" unique_id=63180379]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "D"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="rotate" type="Control" parent="Keybinds" unique_id=348664561]
+anchors_preset = 0
+offset_top = 134.0
+offset_right = 500.0
+offset_bottom = 172.0
+
+[node name="L" type="Label" parent="Keybinds/rotate" unique_id=1280368488]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "ROTATE"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/rotate" unique_id=683177769]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/rotate/RebindButton" unique_id=1069301321]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "W"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="soft_drop" type="Control" parent="Keybinds" unique_id=1173059200]
+anchors_preset = 0
+offset_top = 177.0
+offset_right = 500.0
+offset_bottom = 215.0
+
+[node name="L" type="Label" parent="Keybinds/soft_drop" unique_id=627398530]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "SOFT DROP"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/soft_drop" unique_id=1874039509]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/soft_drop/RebindButton" unique_id=1412260603]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "S"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hard_drop" type="Control" parent="Keybinds" unique_id=1922315878]
+anchors_preset = 0
+offset_top = 220.0
+offset_right = 500.0
+offset_bottom = 258.0
+
+[node name="L" type="Label" parent="Keybinds/hard_drop" unique_id=899493056]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "HARD DROP"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/hard_drop" unique_id=1099999956]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/hard_drop/RebindButton" unique_id=976822099]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "SPACE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="hold" type="Control" parent="Keybinds" unique_id=1591587385]
+anchors_preset = 0
+offset_top = 263.0
+offset_right = 500.0
+offset_bottom = 301.0
+
+[node name="L" type="Label" parent="Keybinds/hold" unique_id=1852912272]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "HOLD PIECE"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/hold" unique_id=575534785]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/hold/RebindButton" unique_id=1427641001]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "C"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skill_1" type="Control" parent="Keybinds" unique_id=1556238651]
+anchors_preset = 0
+offset_top = 306.0
+offset_right = 500.0
+offset_bottom = 344.0
+
+[node name="L" type="Label" parent="Keybinds/skill_1" unique_id=1841973237]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "SKILL 1"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/skill_1" unique_id=1765120846]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/skill_1/RebindButton" unique_id=512498467]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skill_2" type="Control" parent="Keybinds" unique_id=453363593]
+anchors_preset = 0
+offset_top = 349.0
+offset_right = 500.0
+offset_bottom = 387.0
+
+[node name="L" type="Label" parent="Keybinds/skill_2" unique_id=1375750542]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "SKILL 2"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/skill_2" unique_id=883574798]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/skill_2/RebindButton" unique_id=1536967907]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "2"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="skill_3" type="Control" parent="Keybinds" unique_id=510741112]
+anchors_preset = 0
+offset_top = 392.0
+offset_right = 500.0
+offset_bottom = 430.0
+
+[node name="L" type="Label" parent="Keybinds/skill_3" unique_id=1509996628]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "SKILL 3"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/skill_3" unique_id=1295525122]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/skill_3/RebindButton" unique_id=442479806]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="pause" type="Control" parent="Keybinds" unique_id=1048752968]
+anchors_preset = 0
+offset_top = 435.0
+offset_right = 500.0
+offset_bottom = 473.0
+
+[node name="L" type="Label" parent="Keybinds/pause" unique_id=814300115]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 1.0
+offset_right = 245.0
+offset_bottom = 37.0
+text = "PAUSE / RESUME"
+vertical_alignment = 1
+
+[node name="RebindButton" type="TextureButton" parent="Keybinds/pause" unique_id=1676838100]
+layout_mode = 0
+offset_left = 320.0
+offset_right = 490.0
+offset_bottom = 38.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Value" type="Label" parent="Keybinds/pause/RebindButton" unique_id=194118528]
+layout_mode = 0
+offset_right = 170.0
+offset_bottom = 38.0
+text = "ESCAPE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResetKeys" type="TextureButton" parent="." unique_id=327815500]
+layout_mode = 0
+offset_left = 645.0
+offset_top = 620.0
+offset_right = 915.0
+offset_bottom = 681.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="ResetKeys" unique_id=193085392]
+layout_mode = 0
+offset_top = 2.0
+offset_right = 275.0
+offset_bottom = 54.0
+text = "RESET KEYBINDS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SaveButton" type="TextureButton" parent="." unique_id=976364087]
+layout_mode = 0
+offset_left = 311.0
+offset_top = 621.0
+offset_right = 584.0
+offset_bottom = 681.0
+texture_normal = ExtResource("5")
+texture_pressed = ExtResource("6")
+texture_hover = ExtResource("7")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="L" type="Label" parent="SaveButton" unique_id=1806448790]
+layout_mode = 0
+offset_left = -9.0
+offset_top = -1.0
+offset_right = 286.0
+offset_bottom = 59.0
+text = "SAVE & BACK"
+horizontal_alignment = 1
+vertical_alignment = 1

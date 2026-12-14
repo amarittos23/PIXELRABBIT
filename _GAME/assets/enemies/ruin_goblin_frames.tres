@@ -1,0 +1,153 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cydnqdqk5ay2e"]
+
+[ext_resource type="Texture2D" uid="uid://r32f4y7d3il8" path="res://assets/enemies/chapter3_goblin_frames/f72bcb52-4ee6-4d94-bc6e-dfff4ec0bbc0.webp" id="1_qijgb"]
+[ext_resource type="Texture2D" uid="uid://3lg7uyidcidq" path="res://assets/enemies/chapter3_goblin_frames/idle_01.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cniiel2khkhbg" path="res://assets/enemies/chapter3_goblin_frames/idle_02.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://c0vw673r4lkw0" path="res://assets/enemies/chapter3_goblin_frames/idle_03.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://bir5a1ijbc4ae" path="res://assets/enemies/chapter3_goblin_frames/idle_04.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://byikrqjjx55u4" path="res://assets/enemies/chapter3_goblin_frames/idle_05.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cogt6masdxtjt" path="res://assets/enemies/chapter3_goblin_frames/side_left_03.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://yhsc8g5rov7x" path="res://assets/enemies/chapter3_goblin_frames/side_left_04.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://c274m32sqngro" path="res://assets/enemies/chapter3_goblin_frames/side_left_05.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://co8r05xsqj28v" path="res://assets/enemies/chapter3_goblin_frames/side_right_00.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://cluhyxv1mjuj" path="res://assets/enemies/chapter3_goblin_frames/side_right_01.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://co4kk0ssgo2qc" path="res://assets/enemies/chapter3_goblin_frames/side_right_02.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://cfroa3ifxh1a0" path="res://assets/enemies/chapter3_goblin_frames/side_right_03.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://bfgwhbvqdmtnn" path="res://assets/enemies/chapter3_goblin_frames/side_right_04.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://k2g1nd2ea077" path="res://assets/enemies/chapter3_goblin_frames/side_right_05.png" id="30"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_330tw"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(192, 528, 96, 132)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0aobm"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(298, 540, 149, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjax1"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(447, 540, 149, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gflhp"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(596, 540, 149, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gywhm"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(745, 540, 149, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_78x8n"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(149, 378, 149, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1aqhc"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(298, 378, 149, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v4m2k"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(447, 378, 149, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2hyjh"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(745, 378, 149, 126)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dymt1"]
+atlas = ExtResource("1_qijgb")
+region = Rect2(894, 378, 149, 126)
+
+[resource]
+resource_name = "ruin_goblin_frames"
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_330tw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0aobm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bjax1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gflhp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gywhm")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_78x8n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1aqhc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v4m2k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2hyjh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dymt1")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 8.0
+}]

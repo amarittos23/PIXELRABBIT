@@ -1,0 +1,34 @@
+{
+  "idle": [
+    "idle_00.png",
+    "idle_01.png",
+    "idle_02.png",
+    "idle_03.png",
+    "idle_04.png",
+    "idle_05.png"
+  ],
+  "back": [
+    "back_00.png",
+    "back_01.png",
+    "back_02.png",
+    "back_03.png",
+    "back_04.png",
+    "back_05.png"
+  ],
+  "side_left": [
+    "side_left_00.png",
+    "side_left_01.png",
+    "side_left_02.png",
+    "side_left_03.png",
+    "side_left_04.png",
+    "side_left_05.png"
+  ],
+  "side_right": [
+    "side_right_00.png",
+    "side_right_01.png",
+    "side_right_02.png",
+    "side_right_03.png",
+    "side_right_04.png",
+    "side_right_05.png"
+  ]
+}
